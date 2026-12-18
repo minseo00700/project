@@ -60,7 +60,7 @@ df_pecvd, df_waf, df_recipe=get_all_dataset()
 def main():
     menus = ["1. EDA (데이터 탐색)", "2. Wafer 좌표", "3. Wafer THK Heatmap", \
              "4. ANOVA", "5. Cpk", "6. 상관계수", "7. 최소제곱법:OLS", "8. FDC Trend", "9. 선택 다중회귀"]
-    menu = st.sidebar.radio("렛유인", menus)
+    menu = st.sidebar.radio("project", menus)
 
 #%%
 
