@@ -37,7 +37,7 @@ import project2_modified as pj2
 import matplotlib.pyplot as plt
 
 #-------
-import mataplotlib.font_manager as fm
+import matplotlib.font_manager as fm
 import os
 import platform
 
