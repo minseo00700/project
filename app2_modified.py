@@ -36,7 +36,12 @@ from project2_modified import load_data, anova_pro, wafer_map, fdc_trend, fdc_tr
 import project2_modified as pj2
 import matplotlib.pyplot as plt
 
-st.set_page_config(page_title='letuin', layout='wide')
+#-------
+import mataplotlib.font_manager as fm
+import os
+import platform
+
+st.set_page_config(page_title='project', layout='wide')
 
 @st.cache_data
 def get_all_dataset():
